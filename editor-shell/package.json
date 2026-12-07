@@ -1,7 +1,7 @@
 {
   "name": "verb-editor-shell",
   "productName": "VERB Studio",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Carcasa de escritorio (Electron) del editor VERB Studio: carga studio.verb-engine.com",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
@@ -44,7 +44,7 @@
         "name": "Copia de proyecto de VERB Studio",
         "description": "Copia de proyecto de VERB Studio",
         "role": "Editor",
-        "icon": "build/icon.png"
+        "icon": "build/archivo-verbproj"
       }
     ],
     "win": {
@@ -56,7 +56,8 @@
           ]
         }
       ],
-      "artifactName": "VERB-Studio-Setup.${ext}"
+      "artifactName": "VERB-Studio-Setup.${ext}",
+      "icon": "build/icon.ico"
     },
     "nsis": {
       "oneClick": false,
@@ -75,14 +76,16 @@
       ],
       "category": "public.app-category.developer-tools",
       "identity": null,
-      "artifactName": "VERB-Studio-mac.${ext}"
+      "artifactName": "VERB-Studio-mac.${ext}",
+      "icon": "build/icon.icns"
     },
     "linux": {
       "target": [
         "AppImage"
       ],
       "category": "Development",
-      "artifactName": "VERB-Studio-linux.${ext}"
+      "artifactName": "VERB-Studio-linux.${ext}",
+      "icon": "build/icons"
     },
     "publish": [
       {
